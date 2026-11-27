@@ -97,7 +97,7 @@ export const experiences: Experience[] = [
     start: "2025-7",
     end: "2025-10",
     description: [
-      "Conducted temperature forecasting research using a hybrid CNN-BiLSTM with Attention model, achieving an MSE of 0.214, MAE of 0.333, and CORR of 0.864 for a 96-hour forecast.",
+      "Conducted temperature forecasting research using a hybrid CNN-BiLSTM with Attention model.",
       "Developed an attendance log generation application integrated with a Telegram Bot for automated attendance reporting.",
     ],
   },
